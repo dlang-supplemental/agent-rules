@@ -9,6 +9,10 @@ When assembling context for this org's repos, resolve:
 
 Shared changes: PR `dev-centr/agent-rules`. Org-only: commit here.
 
+## D collector
+
+Mark a function `@nogc` when every call it makes is `@nogc`. When the needed function has no `@nogc` implementation, call it on a thread that uses `tgc`. Skill `d-nogc-tgc` in `dev-centr/agent-rules`. Do not paste that skill here.
+
 ## Docs template
 
 - `DOCS_TEMPLATE`: https://github.com/dev-centr/agent-rules/blob/main/templates/docs-default.md
