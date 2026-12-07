@@ -9,6 +9,10 @@ When assembling context for this org's repos, resolve:
 
 Shared changes: PR `dev-centr/agent-rules`. Org-only: commit here.
 
+## Deprecation database
+
+Org overlay for retired/deprecated CI labels: [`catalogs/deprecations/`](catalogs/deprecations/). Shared catalog + skill `deprecation-db` live in `dev-centr/agent-rules`. Consult both before writing or repairing workflows.
+
 ## D collector
 
 Mark a function `@nogc` when every call it makes is `@nogc`. When the needed function has no `@nogc` implementation, call it on a thread that uses `tgc`. Skill `d-nogc-tgc` in `dev-centr/agent-rules`. Do not paste that skill here.

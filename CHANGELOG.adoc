@@ -1,5 +1,11 @@
 = Changelog
 
+== 2026-12-06
+
+=== Deprecation DB overlay
+
+* Add `catalogs/deprecations/` org overlay pointer for skill `deprecation-db` (shared cache lives in `dev-centr/agent-rules`).
+
 == 2026-11-20
 
 === Docs template pointer
